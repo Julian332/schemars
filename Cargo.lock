@@ -950,9 +950,8 @@ checksum = "2b15c43186be67a4fd63bee50d0303afffcef381492ebe2c5d87f324e1b8815c"
 
 [[package]]
 name = "rust_decimal"
-version = "1.37.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "faa7de2ba56ac291bd90c6b9bece784a52ae1411f9506544b3eae36dd2356d50"
+version = "1.38.0"
+source = "git+https://github.com/Julian332/rust-decimal?branch=pg#d838494bdaa3343a28af2c258b8bc1352766fe50"
 dependencies = [
  "arrayvec",
  "num-traits",
